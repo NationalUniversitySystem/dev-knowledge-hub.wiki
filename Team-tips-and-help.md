@@ -25,6 +25,7 @@ Tools and habits developed over the years.
 	- If the files are not being ignored, please add them to the project's `.gitignore` file, and add them to your global `.gitignore` file as well.
 	- Among other tools, the plugin has the very useful function `write_to_log()` which can be utilized like `console.log()` in JS. The function will log whatever is passed to it to the `debug.log` file so you can inspect strings or any form of data that you are working on instead of printing blocks of code and shifting the layout of the site you are working on.
 - Do not use `git add .` before running `git status`. Make sure the right files are being committed. Using a GUI helps. A lot of times the wrong files have been added to commits and results in extra code sniffing done by bots in the CI process, dirtying up pull requests and extra work.
+- Always add the trailing slash `/` when adding URLs in content of pages, and in code for that matter. You may think it is only one redirect from non-slash to slash, but you may be unaware of other redirects in place or that may be added in the future. Redirects can add to load times and add to bad UX.
 - Add **all** the CONSTANTS below to `wp-config.php` at the beginning of all projects.
 	- Among other things, they will help a lot during debugging and overall development of code. White screen of death won't catch you off guard.
 	- This will generate any and all warnings and errors that the codebase might be generating.
