@@ -26,3 +26,7 @@
 	- Use the same release notes as the PR into `master` branch.
 	- Major and Minor releases get names (v1.XX.XX and v1.1.XX) but not patch releases (vX.X.1).
 - If accessible, add an annotation of the release and version number to Google Analytics.
+
+## Housekeeping
+- Clean unused and already merged branches. Make sure you exercise good housekeeping by deleting unused branches locally and remotely.
+- Close `issues`. Make sure you close those issues that have been fixed, in case they were not automatically closed via keywords in the release notes. 
