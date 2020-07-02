@@ -6,7 +6,7 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
     * Suggested VS extension for realtime preview: [HTML Realtime Preview](https://marketplace.visualstudio.com/items?itemName=ty4z2008.html-preview#review-details)
 - [ ] Add the copy from the deck into the correct snippets within the HTML template
 - [ ] Update HTML email template to add images
-- [ ] Once HTML email is done, convert it to PDF: https://www.sejda.com/html-to-pdf
+- [ ] Once HTML email is done, convert to PDF: https://www.sejda.com/html-to-pdf
 - Workamajig Proofs
     - [ ] CR - Review
         * Deliverable name: Design Proof: CR Review
@@ -38,12 +38,14 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
         * File name: Job-Number_+_Job_Name_+_Review-Round-Name (i.e. 20-NU-1234_Email_Name_Final-Proofread)
 - [ ] Test email template on Acid (fix issues)
 - [ ] Upload and save template to Eloqua under the correct folder location (i.e. All > NU > Newsletter > [Workamajig number & job name])
+    * Under Emails menu: Create an Email > Blank HTML Email > paste code > add "From" options (name & email from deck) > add Subject > save )
 - [ ] Make sure the following are done
     * Subject line
     * Replace "field merges" in the markup: https://drive.google.com/file/d/1pPVcMmdpPuu-R7lG59B2NlQM1lrEEOxU/view?ths=true
 - Save in the correct location:
     - [ ] Google Drive (HTML file)
     - [ ] Marcom3 (HTML file, image(s))
+- [ ] Send confirmation in Jig
 
 ---
 
