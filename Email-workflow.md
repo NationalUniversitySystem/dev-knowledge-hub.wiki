@@ -1,3 +1,4 @@
+The following steps are based on the [Email Project Schedule Breakdown](https://docs.google.com/spreadsheets/d/1-YDvSdWL7-4Rg9_A_a0Sr51ORVJpds756IwNvv0iFI4/edit#gid=0):
 - [ ] Receive copy from Deb, Coco, Karaline or Adam
 - [ ] Choose affiliate and type of HTML template is needed or referenced job# on Marcom1/Workamajig
 - [ ] Upload images to ELQ - ELQ login > components > images
@@ -43,3 +44,8 @@
 - Save in the correct location:
     - [ ] Google Drive (HTML file)
     - [ ] Marcom3 (HTML file, image(s))
+
+---
+
+*CR: Creative Review*
+*CE-AS: Channel Expert & Account Services*
