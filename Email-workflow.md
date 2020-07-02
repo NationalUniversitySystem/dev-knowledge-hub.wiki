@@ -48,4 +48,5 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 ---
 
 *CR: Creative Review*
+
 *CE-AS: Channel Expert & Account Services*
