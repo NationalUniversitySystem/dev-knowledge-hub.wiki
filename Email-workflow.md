@@ -44,7 +44,7 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 	* Subject line
 	* Replace "field merges" in the markup: https://drive.google.com/file/d/1pPVcMmdpPuu-R7lG59B2NlQM1lrEEOxU/view?ths=true
 - Save in the correct location:
-	- [ ] Google Drive (HTML file)
+	- [ ] [Google Drive](https://drive.google.com/drive/folders/1QmKy2TpwRX23dFknkixXDEHUb_eAkcdY?usp=sharing) (HTML file)
 	- [ ] Marcom3 (HTML file, image(s))
 - [ ] Send confirmation in Jig
 
