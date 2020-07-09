@@ -40,9 +40,6 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 - [ ] Test email template on [Acid](https://www.emailonacid.com/) (fix issues)
 - [ ] Upload and save template to Eloqua under the correct folder location (i.e. All > NU > Newsletter > [Workamajig number & job name])
 	* Under Emails menu: Create an Email > Blank HTML Email > paste code > add "From" options (name & email from deck) > add Subject > save )
-- [ ] Make sure the following are done
-	* Subject line
-	* Replace "field merges" in the markup: https://drive.google.com/file/d/1pPVcMmdpPuu-R7lG59B2NlQM1lrEEOxU/view?ths=true
 - Save in the correct location:
 	- [ ] [Google Drive](https://drive.google.com/drive/folders/1QmKy2TpwRX23dFknkixXDEHUb_eAkcdY?usp=sharing) (HTML file)
 	- [ ] Marcom3 (HTML file, image(s))
