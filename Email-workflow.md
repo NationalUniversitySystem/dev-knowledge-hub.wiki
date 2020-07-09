@@ -10,33 +10,37 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 - [ ] Once HTML email is done, convert to PDF: https://www.sejda.com/html-to-pdf
 - Workamajig Proofs
 	- [ ] CR - Review
-		* Deliverable name: Design Proof: CR Review
-		* Deb's copy: Deb & Alicia
-		* Coco's copy: Nicole Brown & Alicia
-		* Adam's copy: Adam & Alicia
-		* Karaline's copy: Karaline & Alicia
-		* Notifications: yourself, Juvi & Lynda
-		* File name: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email-Name_CR-Review)
+		* **Deliverable name**: Design Proof: CR Review
+		* **Approval list**:
+			* Deb's copy: Deb & Alicia
+			* Coco's copy: Nicole Brown & Alicia
+			* Adam's copy: Adam & Alicia
+			* Karaline's copy: Karaline & Alicia
+		* **Notifications**: yourself, Juvi & Lynda
+		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email-Name_CR-Review)
 	- [ ] CE-AS - Review
-		* Deliverable name: Design Proof: CE-AS Review
-		* CE Email: Lizzy || April
-		* NU, NUS & NUVHS: Jordan
-		* NCU & CityU: Marissa || Denisse
-		* Sanford: Kirsten || Danielle
-		* Notifications: yourself, Juvi, Lynda, Alicia, and whoever wrote the copy
-		* File name: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email-Name_CE-AS-Review)
+		* **Deliverable name**: Design Proof: CE-AS Review
+		* **Approval list**:
+			* CE Email: Lizzy || April _**and** one of the following_:
+			* NU, NUS & NUVHS: Jordan
+			* NCU & CityU: Marissa || Denisse
+			* Sanford: Kirsten || Danielle
+		* **Notifications**: yourself, Juvi, Lynda, Alicia, and whoever wrote the copy
+		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email-Name_CE-AS-Review)
 	- [ ] Client - Review
-		* Deliverable name: Design Proof: Client Review
-		* NU, NUS & NUVHS: Jordan
-		* NCU & CityU: Marissa || Denisse
-		* Sanford: Kirsten || Danielle
-		* Notifications: yourself, Juvi, Lizzy || April, Lynda, Alicia, and whoever wrote the copy
-		* File name: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email_Name_Client-Review)
+		* **Deliverable name**: Design Proof: Client Review
+		* **Approval list**:
+			* NU, NUS & NUVHS: Jordan
+			* NCU & CityU: Marissa || Denisse
+			* Sanford: Kirsten || Danielle
+		* **Notifications**: yourself, Juvi, Lizzy || April, Lynda, Alicia, and whoever wrote the copy
+		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email_Name_Client-Review)
 	- [ ] Final Proofread - Review
-		* Deliverable name: Design Proof: Final Proofread
-		* Whoever DIDN’T write the copy
-		* Notifications: yourself, Juvi, Lynda, and whoever wrote the copy
-		* File name: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email_Name_Final-Proofread)
+		* **Deliverable name**: Design Proof: Final Proofread
+		* **Approval list**:
+			* Whoever DIDN’T write the copy
+		* **Notifications**: yourself, Juvi, Lynda, and whoever wrote the copy
+		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email_Name_Final-Proofread)
 - [ ] Test email template on [Acid](https://www.emailonacid.com/) (fix issues)
 - [ ] Upload and save template to Eloqua under the correct folder location (i.e. All > NU > Newsletter > [Workamajig number & job name])
 	* Under Emails menu: Create an Email > Blank HTML Email > paste code > add "From" options (name & email from deck) > add Subject > save )
