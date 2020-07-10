@@ -43,7 +43,7 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email_Name_Final-Proofread)
 - [ ] Test email template on [Acid](https://www.emailonacid.com/) (fix issues)
 - [ ] Upload and save template to Eloqua under the correct folder location (i.e. All > NU > Newsletter > [Workamajig number & job name])
-	* Under Emails menu: Create an Email > Blank HTML Email > paste code > add "From" options (name & email from deck) > add Subject > save )
+	* Under Emails menu: Create an Email > Blank HTML Email > paste code > add "From" options (name & email from deck) > save )
 - Save in the correct location:
 	- [ ] [Google Drive](https://drive.google.com/drive/folders/1QmKy2TpwRX23dFknkixXDEHUb_eAkcdY?usp=sharing) (HTML file)
 	- [ ] Marcom3 (HTML file, image(s))
