@@ -16,7 +16,7 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 			* Coco's copy: Nicole Brown & Alicia
 			* Adam's copy: Adam & Alicia
 			* Karaline's copy: Karaline & Alicia
-		* **Notifications**: yourself, Juvi & Lynda
+		* **Notifications**: yourself, Juvi, Lynda & the people from options above.
 		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email-Name_CR-Review)
 	- [ ] CE-AS - Review
 		* **Deliverable name**: Design Proof: CE-AS Review
@@ -25,7 +25,7 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 			* NU, NUS & NUVHS: Jordan
 			* NCU & CityU: Marissa || Denisse
 			* Sanford: Kirsten || Danielle
-		* **Notifications**: yourself, Juvi, Lynda, Alicia, and whoever wrote the copy
+		* **Notifications**: yourself, Juvi, Lynda, Alicia, whoever wrote the copy & the people from options above.
 		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email-Name_CE-AS-Review)
 	- [ ] Client - Review
 		* **Deliverable name**: Design Proof: Client Review
@@ -33,13 +33,13 @@ The following steps are based on the [Email Project Schedule Breakdown](https://
 			* NU, NUS & NUVHS: Jordan
 			* NCU & CityU: Marissa || Denisse
 			* Sanford: Kirsten || Danielle
-		* **Notifications**: yourself, Juvi, Lizzy || April, Lynda, Alicia, and whoever wrote the copy
+		* **Notifications**: yourself, Juvi, Lizzy || April, Lynda, Alicia, whoever wrote the copy & the person from options above.
 		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email_Name_Client-Review)
 	- [ ] Final Proofread - Review
 		* **Deliverable name**: Design Proof: Final Proofread
 		* **Approval list**:
-			* Whoever DIDN’T write the copy
-		* **Notifications**: yourself, Juvi, Lynda, and whoever wrote the copy
+			* Whoever DIDN’T write the copy. Copy writer should be the one who's assigned for this task on the "Schedule" tab.
+		* **Notifications**: yourself, Juvi, Lynda, whoever wrote the copy and the person from options above.
 		* **File name**: {Job-Number}\_{Job-Name}\_{Review-Round-Name} (i.e. 20-NU-1234_Email_Name_Final-Proofread)
 - [ ] Test email template on [Acid](https://www.emailonacid.com/) (fix issues)
 - [ ] Upload and save template to Eloqua under the correct folder location (i.e. All > NU > Newsletter > [Workamajig number & job name])
