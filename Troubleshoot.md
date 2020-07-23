@@ -2,7 +2,7 @@
 
 <img src="https://kinsta.com/wp-content/uploads/2018/01/ERR_TOO_MANY_REDIRECTS-error-in-chrome.png" width="700" alt="Screenshot of Google Chrome browser displaying an error.">
 
-- 1 - Clear browser data (suggested time range: 24 hours)
+- 1 - Clear browser data (suggested time range: 24 hours).
 - 2  - Delete Cookies on that specific site where this issue is happening.
 - 3 - Flushed DB cache:
     - 3.1 - `vagrant ssh`
@@ -13,7 +13,7 @@
     - wp_options - `siteurl` & `home` (http should be included)
     - wp_site - domain (url without http)
     - wp_sitemeta - `siteurl` (http should be included)
-- 5 - Confirm local domain are correct on `wp_blogs` table
+- 5 - Confirm local domain are correct on `wp_blogs` table.
 
 Helpful links:
 - [How to Fix ERR_TOO_MANY_REDIRECTS on Your WordPress Site](https://kinsta.com/blog/err_too_many_redirects/)
