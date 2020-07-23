@@ -3,8 +3,8 @@
 <img src="https://kinsta.com/wp-content/uploads/2018/01/ERR_TOO_MANY_REDIRECTS-error-in-chrome.png" width="700" alt="Screenshot of Google Chrome browser displaying an error.">
 
 - 1 - Clear browser data (suggested time range: 24 hours).
-- 2  - Delete Cookies on that specific site where this issue is happening.
-- 3 - Flushed DB cache:
+- 2 - Delete Cookies on that specific site where this issue is happening.
+- 3 - Flush DB cache:
     - 3.1 - `vagrant ssh`
     - 3.2 - Navigate to the very top level of your VM: `cd ../../..`
     - 3.3 - Access to the site where you are having the issue
