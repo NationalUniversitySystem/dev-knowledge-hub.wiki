@@ -1,0 +1,19 @@
+## Fix ERR_TOO_MANY_REDIRECTS:
+
+<img src="https://kinsta.com/wp-content/uploads/2018/01/ERR_TOO_MANY_REDIRECTS-error-in-chrome.png" width="700">
+- 1 - Clear browser data (suggested time range: 24 hours)
+- 2  - Delete Cookies on that specific site where this issue is happening.
+- 3 - Flushed DB cache:
+    - 3.1 - `vagrant ssh`
+    - 3.2 - Navigate to the very top level of your VM: `cd ../../..`
+    - 3.3 - Access to the site where you are having the issue
+    - 3.4 - `wp cache flush`
+- 4 - Check HTTP to HTTPS Redirects on the following tables:
+    - wp_options - `siteurl` & `home` (http should be included)
+    - wp_site - domain (url without http)
+    - wp_sitemeta - `siteurl` (http should be included)
+- 5 - Confirm local domain are correct on `wp_blogs` table
+
+Helpful links:
+- [How to Fix ERR_TOO_MANY_REDIRECTS on Your WordPress Site](https://kinsta.com/blog/err_too_many_redirects/)
+- [How to Fix err_too_many_redirects in WordPress](https://www.hostinger.com/tutorials/how-to-fix-err-too-many-redirects#1-Deleting-Browser-Data)
