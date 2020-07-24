@@ -1,4 +1,10 @@
-## Fix ERR_TOO_MANY_REDIRECTS:
+# Local Environment Import
+
+---
+
+## Troubleshooting
+
+### Fix ERR_TOO_MANY_REDIRECTS
 
 <img src="https://kinsta.com/wp-content/uploads/2018/01/ERR_TOO_MANY_REDIRECTS-error-in-chrome.png" width="700" alt="Screenshot of Google Chrome browser displaying an error.">
 
