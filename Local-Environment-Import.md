@@ -1,4 +1,3 @@
-# Local Environment Import
 Here are some helpful steps and info to import a WPVIP site's database (DB) into a local environment so that devs can work with data that is as close as possible to the live environment.
 
 - Download database(s) from [VaultPress](https://dashboard.vaultpress.com/).
