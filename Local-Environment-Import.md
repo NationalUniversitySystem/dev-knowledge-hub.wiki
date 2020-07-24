@@ -24,3 +24,13 @@
 Helpful links:
 - [How to Fix ERR_TOO_MANY_REDIRECTS on Your WordPress Site](https://kinsta.com/blog/err_too_many_redirects/)
 - [How to Fix err_too_many_redirects in WordPress](https://www.hostinger.com/tutorials/how-to-fix-err-too-many-redirects#1-Deleting-Browser-Data)
+
+### Fix redirect to the production environment
+An issue you might run into when importing a site from production (or any other environment) to your local, is the your local URL redirecting to the source environment URL. To fix this try the following in Google Chrome:
+- Open a new tab (_not_ in incognito mode).
+- Open the dev console before doing going to any URL.
+- Under the **Network** tab, make sure the "disable cache" option is checked.
+- Go to your local environment's admin URL `{local-url.loc/wp-admin/}`.
+- If this does not redirect, log in.
+- Navigate to the Settings -> Permalinks settings page.
+- Save/update settings without actually changing anything.
